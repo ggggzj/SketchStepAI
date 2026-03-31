@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#e2e8f0"/>
+  <ellipse cx="400" cy="280" rx="130" ry="150" fill="#64748b"/>
+  <ellipse cx="380" cy="250" rx="40" ry="50" fill="#cbd5e1"/>
+  <path d="M 320 380 Q 400 420 480 380 L 480 520 L 320 520 Z" fill="#1e293b"/>
+  <text x="400" y="560" text-anchor="middle" fill="#334155" font-size="22" font-family="system-ui,sans-serif">Step 3 - 3-tone values (mock)</text>
+</svg>
