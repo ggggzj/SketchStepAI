@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#fafafa"/>
+  <ellipse cx="400" cy="280" rx="125" ry="145" fill="none" stroke="#0f172a" stroke-width="5"/>
+  <path d="M 310 200 Q 400 160 490 200" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 330 380 Q 400 430 470 380" fill="none" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/>
+  <text x="400" y="520" text-anchor="middle" fill="#0f172a" font-size="22" font-family="system-ui,sans-serif">Step 4 - Contour (mock)</text>
+</svg>

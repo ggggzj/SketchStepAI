@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="none"/>
+  <g stroke="#22d3ee" stroke-width="2" opacity="0.85">
+    <line x1="266.67" y1="0" x2="266.67" y2="600"/>
+    <line x1="533.33" y1="0" x2="533.33" y2="600"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+  </g>
+  <line x1="0" y1="0" x2="800" y2="600" stroke="#f472b6" stroke-width="2" stroke-dasharray="12 8" opacity="0.7"/>
+  <text x="400" y="520" text-anchor="middle" fill="#22d3ee" font-size="22" font-family="system-ui,sans-serif">Step 2 - Proportions (mock)</text>
+</svg>
